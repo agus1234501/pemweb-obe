@@ -4,75 +4,103 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Praktikum Pemrograman Web</title>
+    <title>Praktikum Pemrograman Web - Muhammad Agus Alamsyah</title>
+
+    <!-- Menghubungkan file styles.css eksternal -->
+    <link rel="stylesheet" href="Style.css">
 </head>
 
 <body>
 
     <header>
-        <h1>Praktikum Pemrograman Web</h1>
-        <p>Repository awal OBE.</p>
-    </header>
+        <div>
+            <h1>Praktikum Pemrograman Web</h1>
+            <p>Muhammad Agus Alamsyah | Teknik Komputer UBT</p>
+        </div>
 
-    <nav>
-        <a href="#beranda">Beranda</a>
-        <a href="#tentang">Tentang</a>
-        <a href="#kontak">Kontak</a>
-    </nav>
+        <nav>
+            <a href="#beranda">Beranda</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
 
     <main>
 
+        <!-- Section Beranda -->
         <section id="beranda">
             <h2>Beranda</h2>
 
-            <img src="gambar.webp" alt="Ilustrasi pemrograman web" width="150">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <p>
+                        Halo! Selamat datang di halaman praktikum pemrograman web.
+                        Nama saya <strong>Muhammad Agus Alamsyah</strong>, mahasiswa
+                        <strong>Teknik Komputer UBT</strong> (Universitas Borneo Tarakan)
+                        Lokal A1 Angkatan 2024. Website ini dirancang modern dan responsif
+                        untuk memenuhi tugas pengembangan web berbasis OBE.
+                    </p>
 
-            <p>
-                Selamat datang di halaman praktikum pemrograman web.
-            </p>
+                    <div class="logo-group">
+                        <img src="gambar.webp" alt="Logo UBT">
+                        <img src="CE UBT.png" alt="LOGO CE UBT">
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="AKU.png" alt="Mahasiswa Senyum">
+                </div>
+            </div>
         </section>
 
+        <!-- Section Tentang -->
         <section id="tentang">
             <h2>Tentang</h2>
 
             <article>
                 <h3>Praktikum Pemrograman Web</h3>
+
                 <p>
-                    Halaman ini dibuat untuk memenuhi tugas praktikum
-                    pemrograman web OBE.
+                    Halaman ini dibuat untuk memenuhi tugas praktikum pemrograman web OBE,
+                    menerapkan struktur semantik HTML5 dan penataan gaya modern menggunakan CSS eksternal.
                 </p>
             </article>
         </section>
 
+        <!-- Section Kontak -->
         <section id="kontak">
             <h2>Kontak</h2>
 
             <form>
-                <label for="nama">Nama:</label>
-                <input type="text" id="nama" name="nama">
+                <div class="form-group">
+                    <label for="nama">Nama:</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda...">
+                </div>
 
-                <br><br>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="nama@email.com...">
+                </div>
 
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email">
+                <div class="form-group">
+                    <label for="pesan">Pesan:</label>
+                    <textarea id="pesan" name="pesan" placeholder="Tuliskan pesan Anda di sini..."></textarea>
+                </div>
 
-                <br><br>
-
-                <label for="pesan">Pesan:</label>
-                <textarea id="pesan" name="pesan"></textarea>
-
-                <br><br>
-
-                <button type="submit">Kirim</button>
+                <button type="submit">Kirim Pesan</button>
             </form>
         </section>
 
     </main>
 
     <footer>
-        <p>&copy; 2026 Praktikum Pemrograman Web</p>
+        <p>
+            &copy; 2026 Muhammad Agus Alamsyah - Teknik Komputer UBT
+            (Angkatan 2024, Lokal A1)
+        </p>
     </footer>
 
-</body>
+    <script type="module" src="js/app.js"></script>
 
+</body>
 </html>
