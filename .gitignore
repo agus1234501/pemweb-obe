@@ -1,0 +1,16 @@
+# Environment dan kredensial
+.env
+.env.*
+!.env.example
+
+# Dependency dan cache
+/vendor/
+/node_modules/
+
+# File sistem dan log
+.DS_Store
+Thumbs.db
+*.log
+
+# Executable lokal
+laragon.exe

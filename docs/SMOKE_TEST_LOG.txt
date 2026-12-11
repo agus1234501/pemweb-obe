@@ -1,0 +1,13 @@
+Smoke Test Log — Pemweb-OBE
+
+Tanggal pengujian ulang: isi setelah pengujian dilakukan.
+Lingkungan: Laragon 5, PHP, MySQL/MariaDB, browser.
+
+Daftar pemeriksaan:
+- Homepage: belum diuji ulang setelah pembersihan.
+- GET /api/health.php: belum diuji ulang setelah pembersihan.
+- GET /api/alats.php: membutuhkan konfigurasi .env dan MySQL aktif.
+- Login dan CRUD inventaris: belum diuji ulang setelah pembersihan.
+- Tampilan desktop/mobile: perlu diperiksa melalui browser.
+
+Jangan mengubah status menjadi PASS sebelum hasil aktual dan screenshot tersedia.
